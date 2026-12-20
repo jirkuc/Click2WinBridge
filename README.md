@@ -1,5 +1,7 @@
 # clickbridge
 
+Modified from the original https://github.com/jasasonc/clickbridge to be able to run this on Windows 11.
+
 Click2WinBridge turns the buttons of a Zwift Click v2 into keyboard keys on Windows 11 and Linux.
 It talks to the controller over Bluetooth Low Energy (BLE). It needs no phone
 and no Zwift app while you ride.
